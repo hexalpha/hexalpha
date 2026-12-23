@@ -12,15 +12,14 @@
   <meta name="color-scheme" content="dark">
   <title>JUNEL MOHAMMAD — HEXALPHA / Cyber Command Space</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./singularity-verdant.css?v=2">
   <link rel="stylesheet" href="./desktop-mode.css?v=doom-1">
   <link rel="stylesheet" href="./cyber-recognition.css?v=2">
   <link rel="stylesheet" href="./doom-arcane.css?v=2">
   <link rel="stylesheet" href="./avatar-scene.css?v=1">
   <script src="./avatar-scene.js?v=1" defer></script>
+  <link rel="stylesheet" href="./visual-upgrade.css?v=1">
+  <script src="./shield-scene.js?v=1" defer></script>
   <script src="./singularity.js?v=20261105-1" defer></script>
   <noscript><style>.boot{display:none}</style></noscript>
 </head>
@@ -131,6 +130,28 @@
           <article class="story-beat" data-reveal="right"><span class="beat-index">[ 01.2 ]</span><h3>More than a toolchain.</h3><p>Linux, networking, web-security testing and software engineering shape how I approach problems. I’m interested in both the offense-informed perspective and the engineering required to build dependable defenses.</p></article>
           <article class="story-beat" data-reveal="right"><span class="beat-index">[ 01.3 ]</span><h3>AI with operator control.</h3><p>Local models and security automation should support judgment—not replace verification. My experiments favor scoped tools, approvals, records and clear boundaries.</p></article>
           <div class="story-callout" data-reveal="right"><span>OPERATING PRINCIPLE</span><strong>UNDERSTAND → VERIFY → BUILD → DEFEND.</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shield-lab site-shell" id="shield-model" aria-labelledby="shield-title">
+      <header class="section-heading"><span class="section-heading__id">01.5 / 3D MODEL</span><span class="section-heading__line"></span><span>INTERACTIVE GEOMETRY</span></header>
+      <div class="shield-lab__layout">
+        <div class="shield-lab__copy">
+          <p class="micro-red">SECURITY / VISUAL STUDY</p>
+          <h2 id="shield-title">The security<br><em>shield.</em></h2>
+          <p>A faceted shield built from layers of geometry. Explore its depth and orbital rings in this interactive model.</p>
+          <div class="shield-lab__controls">
+            <button type="button" id="shieldPlay" aria-pressed="true">Pause rotation</button>
+            <label for="shieldAngle">Rotation</label>
+            <input id="shieldAngle" type="range" min="-180" max="180" value="-20" step="1">
+            <button type="button" id="shieldReset">Reset view</button>
+          </div>
+        </div>
+        <div class="shield-lab__stage">
+          <div class="shield-lab__stage-head"><span>HEXALPHA / 3D SHIELD</span><span>DRAG TO ROTATE</span></div>
+          <canvas id="shieldCanvas" tabindex="0" role="img" aria-label="Interactive three dimensional shield. Drag or use arrow keys to rotate."></canvas>
+          <div class="shield-lab__stage-foot"><span>FACETED GEOMETRY</span><span>LOCAL RENDER</span></div>
         </div>
       </div>
     </section>

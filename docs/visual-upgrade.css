@@ -1,0 +1,71 @@
+@font-face{
+  font-family:"Space Grotesk";src:url("./fonts/SpaceGrotesk.woff2") format("woff2");
+  font-style:normal;font-weight:300 700;font-display:swap;
+}
+@font-face{
+  font-family:"DM Mono";src:url("./fonts/DMMono-Medium.woff2") format("woff2");
+  font-style:normal;font-weight:500;font-display:swap;
+}
+@font-face{
+  font-family:"Barlow Condensed";src:url("./fonts/BarlowCondensed-ExtraBold.woff2") format("woff2");
+  font-style:normal;font-weight:800 900;font-display:swap;
+}
+:root{
+  --body:"Space Grotesk",system-ui,sans-serif;
+  --mono:"DM Mono",ui-monospace,monospace;
+  --display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+}
+body{font-family:var(--body)}
+.hero__copy{container-type:inline-size}
+.hero__name>span{
+  font-family:var(--body);font-weight:700;font-size:clamp(54px,8vw,112px);
+  line-height:.98;letter-spacing:-.045em;filter:none;
+  text-shadow:2px 3px 0 #185b2c,5px 7px 0 #10351d,0 12px 25px #0006;
+}
+.hero__name>span.hero__surname{
+  font-family:var(--body);font-weight:700;font-size:clamp(36px,5.5vw,80px);
+  line-height:1.06;letter-spacing:-.055em;color:#d3f7dc;-webkit-text-stroke:0;
+  text-shadow:2px 3px 0 #185b2c,5px 7px 0 #10351d,0 12px 25px #0006;
+}
+@supports(font-size:1cqw){
+  .hero__name>span{font-size:clamp(48px,19cqw,112px)}
+  .hero__name>span.hero__surname{font-size:clamp(32px,12.6cqw,80px)}
+}
+.hero__name .hero__period{color:var(--red);text-shadow:none}
+.display-heading,.contact__headline{letter-spacing:-.015em}
+.mission-card h3{letter-spacing:-.015em}
+.shield-lab{padding-block:clamp(60px,8vw,120px)}
+.shield-lab__layout{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(25px,5vw,85px);align-items:center}
+.shield-lab__copy h2{font:700 clamp(40px,5.5vw,86px)/1.03 var(--body);letter-spacing:-.055em;margin:15px 0 20px;color:#e9f8ed}
+.shield-lab__copy h2 em{font-style:normal;color:#65f994}
+.shield-lab__copy>p:not(.micro-red){max-width:460px;color:#b7c9bb;font:400 clamp(15px,1.3vw,19px)/1.75 var(--body)}
+.shield-lab__controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:26px}
+.shield-lab__controls button{
+  border:1px solid #397b49;background:#102318;color:#d9ffe1;padding:10px 13px;
+  font:500 11px var(--mono);cursor:pointer;
+}
+.shield-lab__controls button:hover{border-color:#83ff9f}
+.shield-lab__controls label{font:500 10px var(--mono);color:#a7d8b0}
+.shield-lab__controls input{width:100px;accent-color:#4af77b}
+.shield-lab__stage{
+  position:relative;overflow:hidden;border:1px solid #347649;
+  background:radial-gradient(ellipse at 50% 42%,#164428 0%,#0b1b10 39%,#050d08 78%);
+  box-shadow:7px 8px 0 #10291a,0 26px 65px #0007;
+}
+.shield-lab__stage::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.27;
+  background-image:linear-gradient(#4cf27d26 1px,transparent 1px),linear-gradient(90deg,#4cf27d26 1px,transparent 1px);
+  background-size:28px 28px;mask-image:radial-gradient(ellipse,#000 25%,transparent 80%);
+}
+.shield-lab__stage-head,.shield-lab__stage-foot{
+  position:relative;display:flex;justify-content:space-between;gap:8px;padding:12px 16px;
+  color:#91d8a2;font:500 10px/1.4 var(--mono);letter-spacing:.07em;
+}
+.shield-lab__stage-head{border-bottom:1px solid #2b5635}
+.shield-lab__stage-foot{border-top:1px solid #2b5635}
+#shieldCanvas{position:relative;display:block;width:100%;height:clamp(310px,36vw,550px);cursor:grab;touch-action:pan-y}
+#shieldCanvas:active{cursor:grabbing}
+#shieldCanvas:focus-visible{outline:2px solid #83ff9f;outline-offset:-3px}
+@media(max-width:900px){.shield-lab__layout{grid-template-columns:1fr}.shield-lab__copy>p:not(.micro-red){max-width:620px}}
+@media(max-width:640px){.shield-lab__stage-head,.shield-lab__stage-foot{font-size:8px;padding:10px}.hero__name>span.hero__surname{letter-spacing:-.05em}}
+@media print{.shield-lab{display:none}}

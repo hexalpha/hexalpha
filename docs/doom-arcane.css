@@ -1,0 +1,36 @@
+/* Green magic field. The short distortion repeats once every five seconds. */
+:root{--doom-emerald:#4af78b;--doom-lime:#adff74;--doom-ink:#030a05}
+.doom-field,.doom-glitch{position:fixed;inset:0;pointer-events:none;background-image:url('./doom-field.svg');background-position:center;background-size:cover}
+.doom-field{z-index:-2;opacity:.68}
+.doom-field::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#030a05b3 0%,#030a0533 55%,transparent 100%)}
+.doom-glitch{z-index:35;opacity:0;animation:doom-distortion 5s linear infinite;mix-blend-mode:screen}
+@keyframes doom-distortion{
+  0%,92%,100%{opacity:0;transform:translateX(0);clip-path:inset(0)}
+  93%{opacity:.36;transform:translateX(-7px);clip-path:polygon(0 18%,100% 18%,100% 21%,0 21%,0 48%,100% 48%,100% 50%,0 50%)}
+  95%{opacity:.28;transform:translateX(9px);clip-path:polygon(0 32%,100% 32%,100% 35%,0 35%,0 67%,100% 67%,100% 69%,0 69%)}
+  97%{opacity:.24;transform:translateX(-4px);clip-path:polygon(0 45%,100% 45%,100% 47%,0 47%,0 82%,100% 82%,100% 84%,0 84%)}
+  99%{opacity:0;transform:translateX(0)}
+}
+.hero__portrait-area .portrait-frame__image img{filter:grayscale(1) sepia(1) hue-rotate(76deg) saturate(1.7) brightness(.9)}
+.hero__recognition{border-color:#4af78b42;background:linear-gradient(115deg,#10381d99,#07150ba8);color:#d9ffe4}
+.hero__recognition small,.recognition__label,.recognition h2 span{color:var(--doom-emerald)}
+.recognition__panel{border-color:#4af78b42;background:radial-gradient(ellipse at 90% 50%,#1c713b55,transparent 45%),linear-gradient(120deg,#101b13,#060e09)}
+.resume-recognition{border-color:#4af78b42;background:linear-gradient(115deg,#102319,#080f0b)}
+body.motion-off .doom-glitch{display:none}
+@media(prefers-reduced-motion:reduce){.doom-glitch{display:none;animation:none}}
+
+.arcane-seal{position:absolute;z-index:0;right:-7%;top:50%;width:min(64vw,875px);aspect-ratio:1;transform:translateY(-50%) perspective(1200px) rotateY(-9deg) rotateX(4deg);pointer-events:none;opacity:.92;mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 100%)}
+.arcane-seal img{width:100%;height:100%;filter:drop-shadow(0 0 15px #16e85c55);animation:seal-turn 90s linear infinite}
+@keyframes seal-turn{to{transform:rotate(360deg)}}
+.hero__name>span:first-child{position:relative}
+.hero__name>span[data-glitch]::after{content:attr(data-glitch);position:absolute;inset:0;color:#62ff95;opacity:0;pointer-events:none;animation:name-glitch 5s linear infinite}
+@keyframes name-glitch{
+  0%,92%,100%{opacity:0;transform:translate(0);clip-path:inset(0)}
+  93%,94%{opacity:.75;transform:translate(5px,0);clip-path:inset(25% 0 62% 0)}
+  95%,96%{opacity:.65;transform:translate(-5px,0);clip-path:inset(58% 0 29% 0)}
+  97%,98%{opacity:.45;transform:translate(3px,0);clip-path:inset(12% 0 80% 0)}
+  99%{opacity:0}
+}
+body.motion-off .arcane-seal img,body.motion-off .hero__name>span[data-glitch]::after{animation:none!important}
+@media(max-width:1020px){.arcane-seal{top:auto;bottom:8%;right:0;width:min(90vw,650px);transform:none;opacity:.7}}
+@media(prefers-reduced-motion:reduce){.arcane-seal img,.hero__name>span[data-glitch]::after{animation:none!important}}

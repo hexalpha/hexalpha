@@ -19,6 +19,8 @@
   <link rel="stylesheet" href="./desktop-mode.css?v=doom-1">
   <link rel="stylesheet" href="./cyber-recognition.css?v=2">
   <link rel="stylesheet" href="./doom-arcane.css?v=2">
+  <link rel="stylesheet" href="./avatar-scene.css?v=1">
+  <script src="./avatar-scene.js?v=1" defer></script>
   <script src="./singularity.js?v=20261105-1" defer></script>
   <noscript><style>.boot{display:none}</style></noscript>
 </head>
@@ -83,12 +85,16 @@
         <div class="portrait-satellite portrait-satellite--one" aria-hidden="true"><span>PERSONAL INTERFACE</span><strong>01 / 05</strong></div>
         <div class="portrait-tilt" id="portraitTilt">
           <div class="portrait-frame">
-            <div class="portrait-frame__top"><span>SUBJECT / JUNEL MOHAMMAD</span><span>Hα—001</span></div>
+            <div class="portrait-frame__top"><span>GITHUB / HEXALPHA</span><span>Hα—001</span></div>
             <div class="portrait-frame__image">
-              <img src="./portrait-themed.jpg?v=20261105-1" alt="Junel Mohammad wearing a maroon suit and glasses in a futuristic red-and-black studio portrait" width="1122" height="1402" fetchpriority="high">
+              <img src="./github-avatar.jpg?v=1" alt="HEXALPHA GitHub profile avatar" width="460" height="460" fetchpriority="high">
               <span class="portrait-frame__scan" aria-hidden="true"></span>
               <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
               <span class="portrait-frame__index">IDENTITY<br>ARCHIVE</span>
+            </div>
+            <div class="avatar-model">
+              <canvas id="avatarModel" width="360" height="260" tabindex="0" role="img" aria-label="Interactive 3D wireframe. Drag or use arrow keys to rotate."></canvas>
+              <div class="avatar-model__label"><span>3D / GEOMETRY</span><strong>ORBITAL MODEL</strong><small>DRAG TO ROTATE</small></div>
             </div>
             <div class="portrait-frame__bottom"><span>CYBERSECURITY ANALYST</span><span>INDIA <b>●</b> ACTIVE</span></div>
           </div>

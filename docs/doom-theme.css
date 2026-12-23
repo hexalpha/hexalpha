@@ -1,0 +1,20 @@
+/* Green sorcery field. The short distortion repeats once every five seconds. */
+:root{--doom-emerald:#4af78b;--doom-lime:#adff74;--doom-ink:#030a05}
+.doom-field,.doom-glitch{position:fixed;inset:0;pointer-events:none;background-image:url('./doom-field.svg');background-position:center;background-size:cover}
+.doom-field{z-index:-2;opacity:.68}
+.doom-field::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#030a05b3 0%,#030a0533 55%,transparent 100%)}
+.doom-glitch{z-index:35;opacity:0;animation:doom-distortion 5s linear infinite;mix-blend-mode:screen}
+@keyframes doom-distortion{
+  0%,92%,100%{opacity:0;transform:translateX(0);clip-path:inset(0)}
+  93%{opacity:.36;transform:translateX(-7px);clip-path:polygon(0 18%,100% 18%,100% 21%,0 21%,0 48%,100% 48%,100% 50%,0 50%)}
+  95%{opacity:.28;transform:translateX(9px);clip-path:polygon(0 32%,100% 32%,100% 35%,0 35%,0 67%,100% 67%,100% 69%,0 69%)}
+  97%{opacity:.24;transform:translateX(-4px);clip-path:polygon(0 45%,100% 45%,100% 47%,0 47%,0 82%,100% 82%,100% 84%,0 84%)}
+  99%{opacity:0;transform:translateX(0)}
+}
+.hero__portrait-area .portrait-frame__image img{filter:grayscale(1) sepia(1) hue-rotate(76deg) saturate(1.7) brightness(.9)}
+.hero__recognition{border-color:#4af78b42;background:linear-gradient(115deg,#10381d99,#07150ba8);color:#d9ffe4}
+.hero__recognition small,.recognition__label,.recognition h2 span{color:var(--doom-emerald)}
+.recognition__panel{border-color:#4af78b42;background:radial-gradient(ellipse at 90% 50%,#1c713b55,transparent 45%),linear-gradient(120deg,#101b13,#060e09)}
+.resume-recognition{border-color:#4af78b42;background:linear-gradient(115deg,#102319,#080f0b)}
+body.motion-off .doom-glitch{display:none}
+@media(prefers-reduced-motion:reduce){.doom-glitch{display:none;animation:none}}

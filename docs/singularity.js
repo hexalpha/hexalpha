@@ -20,9 +20,9 @@
       tags:['PYTHON','FASTAPI','DISCORD','POSTGRESQL'], links:[{label:'VIEW PUBLIC REPOSITORY ↗',href:'https://github.com/hexalpha/HEX-ALERT'}]
     },
     hexbounty: {
-      serial:'003 / AUTHORIZED SECURITY ASSESSMENT', title:'HexBounty', summary:'A local security-assessment workspace focused on explicit scope, approvals, evidence and controlled automation.',
-      notes:['Research and local implementation built around Go, React and containerized services.','Assessment requests, approval checkpoints and run-level tracking are development priorities.','Automated assessment features must be validated individually; full autonomy is not claimed.'],
-      tags:['GO','REACT','DOCKER','LOCAL AI'], links:[]
+      serial:'003 / AUTHORIZED SECURITY ASSESSMENT', title:'HexBounty', summary:'A security-assessment workspace focused on explicit scope, approvals, evidence and controlled automation.',
+      notes:['Implementation built around Go, React and containerized services.','Assessment requests, approval checkpoints and run-level tracking are development priorities.','Automated assessment features must be validated individually; full autonomy is not claimed.'],
+      tags:['GO','REACT','DOCKER','LOCAL AI'], links:[{label:'VIEW PUBLIC REPOSITORY ↗',href:'https://github.com/hexalpha/HexBounty'}]
     },
     hexllm: {
       serial:'004 / LOCAL AI RESEARCH', title:'HEX-ALPHA LLM', summary:'Personal research into private inference, local quantized models and human-controlled tooling.',
@@ -210,9 +210,10 @@
   }
 
   const localAnswers=[
+    {re:/rajasthan police|hackathon|finalist|award|recognition/i,reply:"Junel Mohammad was a finalist at the Rajasthan Police Hackathon. See the recognition section on the portfolio for this achievement."},
     {re:/darktrace|threat intel|intelligence/i,reply:'DarkTrace-X is an actively developed threat-intelligence workspace. It combines source management, ingestion and investigation-oriented interfaces. Stack: Next.js, FastAPI and Python. Public source: github.com/hexalpha/DarkTrace-X.'},
     {re:/alert|discord|cve|jobs|news/i,reply:'HEX ALERT is a Python and FastAPI-based collector and Discord routing system for security news, CVE information and job opportunities. Public source: github.com/hexalpha/HEX-ALERT.'},
-    {re:/hexbounty|bounty|pentest|vapt|assessment|hacking/i,reply:'HexBounty is a local security assessment workspace researching scope-aware, operator-approved testing and auditable workflows. Full autonomous testing is not claimed. Authorized VAPT and web security are key areas of interest.'},
+    {re:/hexbounty|bounty|pentest|vapt|assessment|hacking/i,reply:'HexBounty is a security assessment workspace researching scope-aware, operator-approved testing and auditable workflows. Full autonomous testing is not claimed. Authorized VAPT and web security are key areas of interest.'},
     {re:/llm|ollama|model|ai|qwen|gguf|llama/i,reply:'HEX-ALPHA LLM is local AI research using Ollama, llama.cpp and quantized GGUF models. Focus: private inference and permissioned tool experiments. It is not a released general-purpose model.'},
     {re:/skill|stack|tech|python|linux|docker|network|experience/i,reply:'Core practical areas: Linux/Kali, networking, web security testing, Python automation, FastAPI, Docker, PostgreSQL and local-model experimentation. The interactive capability matrix has more details.'},
     {re:/contact|email|linkedin|hire|collab|reach|resume/i,reply:`Contact Junel at ${email}. GitHub: github.com/hexalpha. LinkedIn: linkedin.com/in/junel123. Open resume.html for a public-safe resume.`},

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./docs/profile-banner.svg" alt="Junel Mohammad | HEXALPHA cybersecurity engineering | Rajasthan Police Hackathon finalist" width="100%" />
+
 # 👋 Hi, I'm Junel Mohammad
 
 ### Cybersecurity • Security Engineering • AI for Defense
@@ -7,6 +9,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=SOC+%7C+VAPT+%7C+GRC;Linux+%7C+Python+%7C+Threat+Research;Building+defensive+security+tools+with+AI;Always+learning.+Always+shipping." alt="Typing SVG" />
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=githubpages&logoColor=58A6FF)](https://hexalpha.github.io/hexalpha/)
+[![Rajasthan Police Hackathon Finalist](https://img.shields.io/badge/RAJASTHAN_POLICE_HACKATHON-FINALIST-10303B?style=for-the-badge&labelColor=0D1117)](https://hexalpha.github.io/hexalpha/#recognition)
 [![DarkTrace-X](https://img.shields.io/badge/DARKTRACE--X-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/hexalpha/DarkTrace-X)
 [![Profile](https://img.shields.io/badge/@HEXALPHA-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/hexalpha)
 
@@ -23,6 +26,7 @@ I'm focused on practical cybersecurity: understanding how systems fail, how thre
 - 🧠 Exploring: **AI-assisted cybersecurity, local LLMs, automation and threat research**
 - 🧪 Current build: **DarkTrace-X**, a defensive threat-intelligence workspace with a local AI copilot
 - 🎓 Background: **M.Sc. Computer Science**
+- 🏅 Recognition: **Rajasthan Police Hackathon Finalist**
 - ⚡ Philosophy: **Build it. Test it. Break assumptions. Improve it.**
 
 ---
@@ -70,7 +74,7 @@ Personal Ollama / llama.cpp and quantized GGUF experiments for multilingual assi
 ### 🔔 [HEX ALERT](https://github.com/hexalpha/HEX-ALERT) · Source preview
 Self-hosted cybersecurity intelligence and job discovery, Discord routing, feed collection, scheduler, FastAPI dashboard, PostgreSQL and optional local GGUF assistant.
 
-### 🛡️ HexBounty · Local development
+### 🛡️ [HexBounty](https://github.com/hexalpha/HexBounty) · Security workspace
 Go + React + Docker security workspace using Ollama, scoped assessment proposals, operator approval, validated commands and auditable execution events. **End-to-end autonomous assessments remain unverified.**
 
 ### 📬 Contact & Resume

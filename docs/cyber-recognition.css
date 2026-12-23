@@ -1,0 +1,19 @@
+/* Recognition and identity accents for the command space. */
+:root{--signal-cyan:#69e4eb;--signal-cyan-muted:#69e4eb38}
+.hero__recognition{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:10px 15px;border:1px solid var(--signal-cyan-muted);background:linear-gradient(115deg,#10303790,#190b15a8);color:#d9fcff;clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%);font:500 11px/1.5 var(--mono);letter-spacing:.06em}
+.hero__recognition:hover,.hero__recognition:focus-visible{border-color:var(--signal-cyan);color:white}
+.hero__recognition svg{width:25px;height:29px;flex:none;color:var(--signal-cyan)}
+.hero__recognition small{display:block;color:var(--signal-cyan);font-size:9px;letter-spacing:.15em}
+.recognition{padding:clamp(36px,6vw,90px) 0;border-bottom:1px solid var(--line)}
+.recognition__panel{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,.42fr);align-items:center;gap:24px;padding:clamp(25px,4vw,65px);border:1px solid var(--signal-cyan-muted);background:radial-gradient(ellipse at 90% 50%,#17616a42,transparent 45%),linear-gradient(120deg,#141019,#090c12);box-shadow:inset 0 1px 0 #a0f7ff21,0 22px 55px #0004}
+.recognition__panel::before{content:'';position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#70e5eb0a 1px,transparent 1px),linear-gradient(90deg,#70e5eb0a 1px,transparent 1px);background-size:30px 30px;mask-image:linear-gradient(90deg,transparent,#000)}
+.recognition__copy,.recognition__emblem{position:relative;min-width:0}
+.recognition__label{font:500 10px/1.5 var(--mono);letter-spacing:.18em;color:var(--signal-cyan);margin:0 0 16px}
+.recognition h2{font:800 clamp(36px,5.5vw,80px)/.98 var(--display);letter-spacing:-.025em;text-transform:uppercase;margin:0;color:#fff}
+.recognition h2 span{color:var(--signal-cyan)}
+.recognition__copy>p:last-child{max-width:570px;color:#c3b9c1;font-size:clamp(15px,1.5vw,19px);margin:18px 0 0}
+.recognition__emblem{width:min(100%,270px);justify-self:center;filter:drop-shadow(0 0 20px #57dce52b)}
+.resume-recognition{border-color:var(--signal-cyan-muted);background:linear-gradient(115deg,#102329,#100d15)}
+.resume-recognition strong{color:var(--signal-cyan)}
+@media(max-width:640px){.recognition__panel{grid-template-columns:1fr}.recognition__emblem{width:145px;justify-self:start}.hero__recognition{font-size:10px}}
+@media print{.recognition__panel,.resume-recognition{box-shadow:none}}

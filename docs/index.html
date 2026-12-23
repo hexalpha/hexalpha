@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#08070a">
   <meta name="description" content="Junel Mohammad — cybersecurity, security engineering, threat intelligence and private AI. Explore projects and research in the HEXALPHA interactive command space.">
-  <meta name="portfolio-build" content="singularity-desktop-mode-fix-2026-11-06-v1">
+  <meta name="portfolio-build" content="cyber-recognition-v1">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Junel Mohammad | HEXALPHA / Cyber Command Space">
   <meta property="og:description" content="Cybersecurity × Engineering × Private AI — a cinematic, interactive portfolio.">
@@ -17,6 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./singularity.css?v=20261105-1">
   <link rel="stylesheet" href="./desktop-mode.css?v=20261106-1">
+  <link rel="stylesheet" href="./cyber-recognition.css?v=1">
   <script src="./singularity.js?v=20261105-1" defer></script>
   <noscript><style>.boot{display:none}</style></noscript>
 </head>
@@ -67,6 +68,7 @@
         <h1 class="hero__name" aria-label="Junel Mohammad"><span data-depth="2">JUNEL</span><span class="hero__surname" data-depth="1">MOHAMMAD<span class="hero__period">.</span></span></h1>
         <p class="hero__title">CYBERSECURITY <span>×</span> SECURITY ENGINEERING <span>×</span> PRIVATE AI</p>
         <p class="hero__description">I design security systems that make evidence useful: from threat-intelligence pipelines and blue-team workflows to authorized testing and local AI research.</p>
+        <a class="hero__recognition" href="#recognition"><svg viewBox="0 0 28 32" fill="none" aria-hidden="true"><path d="M14 2 25 7v9c0 6-5 10-11 14C8 26 3 22 3 16V7z" stroke="currentColor" stroke-width="2"/><path d="m8 15 4 4 8-9" stroke="currentColor" stroke-width="2"/></svg><span><small>RECOGNITION</small>Rajasthan Police Hackathon · Finalist</span></a>
         <div class="hero__actions">
           <a href="#projects" class="action action--primary">ENTER THE ARCHIVE <span>↗</span></a>
           <button class="action action--secondary" type="button" data-open-palette>OPEN COMMAND SPACE <span>⌘</span></button>
@@ -96,6 +98,13 @@
 
     <div class="signal-bar" aria-label="Core disciplines"><div class="signal-bar__inner"><span>CYBERSECURITY <i>✳</i> THREAT INTELLIGENCE <i>✳</i> LINUX <i>✳</i> AUTOMATION <i>✳</i> LOCAL AI <i>✳</i> ENGINEERING <i>✳</i></span><span aria-hidden="true"> CYBERSECURITY <i>✳</i> THREAT INTELLIGENCE <i>✳</i> LINUX <i>✳</i> AUTOMATION <i>✳</i> LOCAL AI <i>✳</i> ENGINEERING <i>✳</i></span></div></div>
 
+    <section class="recognition site-shell" id="recognition" aria-labelledby="recognition-title">
+      <div class="recognition__panel">
+        <div class="recognition__copy"><p class="recognition__label">Hα / SELECTED RECOGNITION</p><h2 id="recognition-title">Rajasthan Police<br>Hackathon <span>Finalist.</span></h2><p>Recognized as a finalist at the Rajasthan Police Hackathon.</p></div>
+        <img class="recognition__emblem" src="./recognition-emblem.svg" alt="" width="280" height="280" loading="lazy">
+      </div>
+    </section>
+
     <section class="section about site-shell" id="about">
       <header class="section-heading" data-reveal="up"><span class="section-heading__id">01 / IDENTITY</span><span class="section-heading__line"></span><span>HUMAN / MACHINE INTERSECTION</span></header>
       <div class="story-grid">
@@ -124,7 +133,7 @@
         <div class="mission-grid">
           <article class="mission-card mission-card--featured tilt-card" data-project="darktrace" data-category="security" data-reveal="up"><div class="mission-card__overline"><span>001 / INTELLIGENCE PLATFORM</span><span class="status-dot">ACTIVE BUILD</span></div><div class="mission-card__visual mission-card__visual--radar" aria-hidden="true"><span class="radar-ring radar-ring--one"></span><span class="radar-ring radar-ring--two"></span><span class="radar-ring radar-ring--three"></span><span class="radar-needle"></span><span class="radar-label">DX/<i>01</i></span></div><div class="mission-card__content"><span class="mission-card__num">PROJECT_001</span><h3>DarkTrace<span>-X</span></h3><p>Threat-intelligence workspace for source discovery, ingestion, investigations and AI-assisted security workflows.</p><div class="mission-card__tags"><span>NEXT.JS</span><span>FASTAPI</span><span>THREAT INTEL</span></div><div class="mission-card__actions"><button type="button" class="dossier-button" data-dossier="darktrace">OPEN DOSSIER <b>↗</b></button><a href="https://github.com/hexalpha/DarkTrace-X" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></div></div></article>
           <article class="mission-card tilt-card" data-project="hexalert" data-category="automation security" data-reveal="up"><div class="mission-card__overline"><span>002 / AUTOMATION SYSTEM</span><span>PUBLIC SOURCE</span></div><div class="mission-card__visual mission-card__visual--wave" aria-hidden="true"><div class="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="visual-mark">ALERT//</span></div><div class="mission-card__content"><span class="mission-card__num">PROJECT_002</span><h3>HEX <span>ALERT</span></h3><p>Security news, CVE and job intelligence collection with Discord distribution and a self-hosted dashboard.</p><div class="mission-card__tags"><span>PYTHON</span><span>DISCORD</span><span>FASTAPI</span></div><div class="mission-card__actions"><button type="button" class="dossier-button" data-dossier="hexalert">OPEN DOSSIER <b>↗</b></button><a href="https://github.com/hexalpha/HEX-ALERT" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></div></div></article>
-          <article class="mission-card tilt-card" data-project="hexbounty" data-category="security ai" data-reveal="up"><div class="mission-card__overline"><span>003 / ASSESSMENT WORKSPACE</span><span>LOCAL DEVELOPMENT</span></div><div class="mission-card__visual mission-card__visual--cross" aria-hidden="true"><span class="crosshair crosshair--one"></span><span class="crosshair crosshair--two"></span><span class="visual-mark">HB//</span></div><div class="mission-card__content"><span class="mission-card__num">PROJECT_003</span><h3>Hex<span>Bounty</span></h3><p>Scope-aware security assessments with operator approvals, evidence trails and local-model experiments.</p><div class="mission-card__tags"><span>GO</span><span>REACT</span><span>OLLAMA</span></div><div class="mission-card__actions"><button type="button" class="dossier-button" data-dossier="hexbounty">OPEN DOSSIER <b>↗</b></button><span class="mission-card__private">LOCAL WORKSPACE</span></div></div></article>
+          <article class="mission-card tilt-card" data-project="hexbounty" data-category="security ai" data-reveal="up"><div class="mission-card__overline"><span>003 / ASSESSMENT WORKSPACE</span><span>PUBLIC SOURCE</span></div><div class="mission-card__visual mission-card__visual--cross" aria-hidden="true"><span class="crosshair crosshair--one"></span><span class="crosshair crosshair--two"></span><span class="visual-mark">HB//</span></div><div class="mission-card__content"><span class="mission-card__num">PROJECT_003</span><h3>Hex<span>Bounty</span></h3><p>Scope-aware security assessments with operator approvals, evidence trails and local-model experiments.</p><div class="mission-card__tags"><span>GO</span><span>REACT</span><span>OLLAMA</span></div><div class="mission-card__actions"><button type="button" class="dossier-button" data-dossier="hexbounty">OPEN DOSSIER <b>↗</b></button><span class="mission-card__private">PUBLIC SOURCE</span></div></div></article>
           <article class="mission-card tilt-card" data-project="hexllm" data-category="ai" data-reveal="up"><div class="mission-card__overline"><span>004 / MACHINE INTELLIGENCE</span><span>RESEARCH TRACK</span></div><div class="mission-card__visual mission-card__visual--ai" aria-hidden="true"><div class="brain-shell"><span></span><span></span><span></span></div><span class="visual-mark">Hα/AI</span></div><div class="mission-card__content"><span class="mission-card__num">PROJECT_004</span><h3>HEX-ALPHA <span>LLM</span></h3><p>Private inference using quantized models, local orchestration and experimental security tooling.</p><div class="mission-card__tags"><span>OLLAMA</span><span>GGUF</span><span>LLAMA.CPP</span></div><div class="mission-card__actions"><button type="button" class="dossier-button" data-dossier="hexllm">OPEN DOSSIER <b>↗</b></button><span class="mission-card__private">RESEARCH STAGE</span></div></div></article>
         </div>
       </div>

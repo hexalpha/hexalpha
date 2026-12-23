@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-labelledby="title">
+  <title id="title">Cybersecurity recognition emblem</title>
+  <defs>
+    <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#b5fbff"/><stop offset=".45" stop-color="#56c9d2"/><stop offset="1" stop-color="#167181"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#2cb7c5" stop-opacity=".22"/><stop offset="1" stop-color="#2cb7c5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="140" cy="140" r="132" fill="url(#glow)"/>
+  <g fill="none" stroke="#64d9e4" stroke-opacity=".4"><circle cx="140" cy="140" r="116" stroke-dasharray="3 7"/><ellipse cx="140" cy="140" rx="129" ry="60" transform="rotate(-24 140 140)"/><circle cx="140" cy="140" r="98"/></g>
+  <path d="M140 46 215 76v58c0 47-34 77-75 101-41-24-75-54-75-101V76z" fill="#10303b" stroke="url(#metal)" stroke-width="3"/>
+  <path d="M140 46v189c41-24 75-54 75-101V76z" fill="#236070" opacity=".48"/>
+  <path d="M140 62 201 86v47c0 37-27 65-61 87-34-22-61-50-61-87V86z" fill="none" stroke="#64d9e4" stroke-opacity=".55"/>
+  <g fill="none" stroke="#72e5ed" stroke-width="2"><path d="M108 141l32-36 32 36-32 35zM140 105v71M108 141h64"/><path d="M108 141H92m80 0h16M140 105V84m0 92v22"/></g>
+  <g fill="#b1fbff"><circle cx="140" cy="105" r="4"/><circle cx="108" cy="141" r="4"/><circle cx="172" cy="141" r="4"/><circle cx="140" cy="176" r="4"/><circle cx="140" cy="141" r="5"/></g>
+  <g fill="#ff536b"><circle cx="32" cy="172" r="4"/><circle cx="243" cy="106" r="4"/></g>
+</svg>
